@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/beko730/beko/blob/main/Kedy.png" alt="mert 15 the coder" width="100%">
+  <img src="https://github.com/beko730/beko730/blob/main/Kedy.png" alt="mert 15 the coder" width="100%">
 </p>
 
 ### ⚡ about
